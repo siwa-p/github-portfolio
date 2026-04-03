@@ -8,7 +8,9 @@ export const personalInfo = {
   githubUrl: "https://github.com/siwa-p",
   googleScholarUrl: "https://scholar.google.com/citations?user=ZUcAvcsAAAAJ&hl=en&oi=ao",
   bio: [
-    "I am a data scientist with a passion for uncovering patterns in data and solving complex problems. I hold a Master's Degree in Data Science from the University of Texas at Austin, where I gained a strong foundation in data science fundamentals, and a PhD in Physics from Louisiana State University. I have completed Data Engineering and Data Science Apprenticeships at Nashville Software School, where I honed my skills in data engineering, coding best practices, and data science tools and concepts. Starting in Spring 2026, I will be teaching part-time as a Data Analytics Instructor at Elizabethtown College. I am currently seeking full-time opportunities where I can leverage my expertise and contribute to impactful projects. I am a hardworking, detail-oriented, and inquisitive individual who values collaboration and continuous learning."
+    "I am a data scientist and engineer with a PhD in Physics from Louisiana State University and a Master's in Data Science from the University of Texas at Austin. I build statistical and machine learning models to derive insights from complex datasets using Python, R, and SQL, and design scalable ETL pipelines using Airflow, dbt, and Snowflake.",
+    "I currently teach Machine Learning with R and a Data Analytics Capstone course (Python and SQL) as an Adjunct Instructor at Elizabethtown College. I also serve as a Data Engineer Assistant Instructor at Nashville Software School, guiding students on the modern data stack — Airflow, dbt, and Snowflake.",
+    "I completed Data Engineering and Data Science Apprenticeships at Nashville Software School, where I built production pipelines, deployed FastAPI services, and applied machine learning to real-world datasets. I am seeking full-time opportunities in data science or data engineering where I can contribute to impactful, data-driven projects."
   ]
 };
 

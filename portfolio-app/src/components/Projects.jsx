@@ -52,8 +52,8 @@ const Projects = () => {
                 tabIndex={0}
                 onKeyDown={(e) => e.key === 'Enter' && setSelected(project)}
               >
-                <div className="compact-top">
-                  <h3 className="compact-title">{project.title}</h3>
+                <h3 className="compact-title">{project.title}</h3>
+                <div className="compact-meta">
                   <span
                     className="compact-category"
                     style={{ background: CATEGORY_COLORS[project.category] || '#718096' }}

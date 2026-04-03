@@ -1,7 +1,7 @@
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.55);
+  background: var(--modal-backdrop);
   z-index: 200;
   display: flex;
   align-items: flex-start;
@@ -11,51 +11,53 @@
 }
 
 .modal-panel {
-  background: white;
+  background: var(--bg-card);
   border-radius: 12px;
   width: 100%;
   max-width: 780px;
   position: relative;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  box-shadow: var(--shadow-modal);
   margin: auto;
+  border: 1px solid var(--border);
 }
 
 .modal-close {
   position: absolute;
   top: 1rem;
   right: 1rem;
-  background: #f7fafc;
-  border: none;
+  background: var(--bg-page);
+  border: 1px solid var(--border);
   border-radius: 50%;
   width: 32px;
   height: 32px;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   cursor: pointer;
-  color: #4a5568;
+  color: var(--text-secondary);
   display: flex;
   align-items: center;
   justify-content: center;
   transition: background 0.2s, color 0.2s;
   z-index: 1;
+  padding: 0;
 }
 
 .modal-close:hover {
-  background: #e2e8f0;
-  color: #1a202c;
+  background: var(--border);
+  color: var(--text-primary);
 }
 
 .modal-header {
   padding: 2rem 2rem 1.5rem;
-  border-bottom: 1px solid #e2e8f0;
+  border-bottom: 1px solid var(--border);
 }
 
 .modal-title {
-  font-size: 1.5rem;
+  font-size: 1.45rem;
   font-weight: 700;
-  color: #2d3748;
+  color: var(--text-primary);
   margin-bottom: 1rem;
-  padding-right: 2rem;
-  line-height: 1.3;
+  padding-right: 2.5rem;
+  line-height: 1.35;
 }
 
 .modal-badges {
@@ -69,35 +71,30 @@
   transition: transform 0.15s;
 }
 
-.modal-badges a:hover {
-  transform: scale(1.04);
-}
-
-.modal-badges img {
-  display: block;
-}
+.modal-badges a:hover { transform: scale(1.04); }
+.modal-badges img { display: block; }
 
 .modal-body {
   padding: 1.5rem 2rem 2rem;
 }
 
 .modal-skills {
-  font-size: 0.95rem;
-  color: #4a5568;
+  font-size: 0.9rem;
+  color: var(--text-muted);
   font-style: italic;
   margin-bottom: 1.25rem;
   line-height: 1.6;
 }
 
 .modal-skills strong {
-  color: #2d3748;
+  color: var(--text-primary);
   font-style: normal;
 }
 
 .modal-description p {
-  font-size: 1rem;
+  font-size: 0.97rem;
   line-height: 1.8;
-  color: #4a5568;
+  color: var(--text-secondary);
   margin-bottom: 0.9rem;
   text-align: justify;
 }
@@ -108,8 +105,8 @@
 
 .modal-achievements strong {
   display: block;
-  color: #2d3748;
-  font-size: 1rem;
+  color: var(--text-primary);
+  font-size: 0.95rem;
   margin-bottom: 0.6rem;
 }
 
@@ -118,37 +115,38 @@
 }
 
 .modal-achievements li {
-  font-size: 0.95rem;
-  color: #4a5568;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
   line-height: 1.7;
   margin-bottom: 0.5rem;
 }
 
 .modal-conclusion {
-  font-size: 0.95rem;
-  color: #4a5568;
+  font-size: 0.92rem;
+  color: var(--text-muted);
   line-height: 1.8;
   margin-top: 1rem;
   font-style: italic;
 }
 
 .modal-run-command {
-  background: #f7fafc;
+  background: var(--bg-page);
+  border: 1px solid var(--border);
   padding: 1rem;
   border-radius: 6px;
   margin-top: 1.25rem;
 }
 
 .modal-run-command p {
-  font-size: 0.9rem;
-  color: #2d3748;
+  font-size: 0.88rem;
+  color: var(--text-primary);
   margin-bottom: 0.5rem;
   font-weight: 500;
 }
 
 .modal-run-command pre {
-  background: #2d3748;
-  color: #f7fafc;
+  background: var(--code-bg);
+  color: var(--code-text);
   padding: 0.75rem 1rem;
   border-radius: 5px;
   overflow-x: auto;
@@ -156,7 +154,7 @@
 
 .modal-run-command code {
   font-family: 'Courier New', monospace;
-  font-size: 0.88rem;
+  font-size: 0.85rem;
 }
 
 .modal-image {
@@ -167,7 +165,7 @@
 .modal-image img {
   max-width: 100%;
   border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--shadow-sm);
 }
 
 @media (max-width: 768px) {

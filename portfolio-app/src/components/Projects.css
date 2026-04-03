@@ -1,6 +1,6 @@
 .projects-page {
   min-height: 100vh;
-  background: #f7fafc;
+  background: var(--bg-page);
   padding: 3rem 2.5rem;
 }
 
@@ -10,12 +10,12 @@
 }
 
 .projects-heading {
-  font-size: 2rem;
+  font-size: 1.9rem;
   font-weight: 700;
-  color: #2d3748;
+  color: var(--text-primary);
   margin-bottom: 1.75rem;
-  padding-bottom: 0.75rem;
-  border-bottom: 3px solid #667eea;
+  padding-bottom: 0.5rem;
+  border-bottom: 3px solid var(--accent);
   display: inline-block;
 }
 
@@ -28,100 +28,100 @@
 }
 
 .filter-btn {
-  background: white;
-  color: #4a5568;
-  border: 2px solid #e2e8f0;
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  border: 1.5px solid var(--border);
   border-radius: 20px;
-  padding: 0.4rem 1rem;
-  font-size: 0.88rem;
+  padding: 0.38rem 0.95rem;
+  font-size: 0.85rem;
   font-weight: 500;
   cursor: pointer;
   transition: all 0.2s;
 }
 
 .filter-btn:hover {
-  border-color: #667eea;
-  color: #667eea;
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .filter-btn.active {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  color: white;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
+  color: #ffffff;
   border-color: transparent;
 }
 
 /* Compact project grid */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.1rem;
 }
 
 .project-card-compact {
-  background: white;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
   border-radius: 10px;
-  padding: 1.5rem;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  padding: 1.4rem;
+  box-shadow: var(--shadow-sm);
   cursor: pointer;
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.65rem;
   outline: none;
 }
 
 .project-card-compact:hover,
 .project-card-compact:focus {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--accent);
 }
 
-.compact-top {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 0.75rem;
-}
-
+/* Title gets full width — category badge moved below */
 .compact-title {
-  font-size: 1rem;
+  font-size: 0.97rem;
   font-weight: 600;
-  color: #2d3748;
-  line-height: 1.35;
-  flex: 1;
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+
+.compact-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
 }
 
 .compact-category {
-  color: white;
-  font-size: 0.7rem;
-  font-weight: 600;
-  padding: 0.2rem 0.6rem;
-  border-radius: 12px;
-  white-space: nowrap;
-  flex-shrink: 0;
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.18rem 0.55rem;
+  border-radius: 10px;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
 }
 
 .compact-desc {
-  font-size: 0.88rem;
-  color: #718096;
-  line-height: 1.65;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.6;
   flex: 1;
 }
 
 .compact-skills {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.35rem;
+  gap: 0.3rem;
 }
 
 .compact-skill {
-  background: #edf2f7;
-  color: #4a5568;
-  font-size: 0.75rem;
-  padding: 0.2rem 0.55rem;
-  border-radius: 12px;
+  background: var(--skill-bg);
+  color: var(--skill-text);
+  font-size: 0.72rem;
+  padding: 0.17rem 0.5rem;
+  border-radius: 10px;
   font-weight: 500;
 }
 
@@ -130,19 +130,18 @@
   color: #553c9a;
 }
 
+[data-theme="dark"] .compact-skill.more {
+  background: #44337a;
+  color: #d6bcfa;
+}
+
 .compact-cta {
-  font-size: 0.82rem;
-  color: #667eea;
+  font-size: 0.8rem;
+  color: var(--accent);
   font-weight: 600;
-  margin-top: auto;
 }
 
 @media (max-width: 768px) {
-  .projects-page {
-    padding: 2rem 1.25rem;
-  }
-
-  .projects-grid {
-    grid-template-columns: 1fr;
-  }
+  .projects-page { padding: 2rem 1.25rem; }
+  .projects-grid { grid-template-columns: 1fr; }
 }
