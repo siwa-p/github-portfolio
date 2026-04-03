@@ -39,18 +39,19 @@ export const projects = [
   {
     id: 1,
     category: "Ongoing",
-    title: "Personal Budget Analyzer (Ongoing)",
-    githubUrl: "https://github.com/Code-Campfire/smores-syntax",
-    skills: "React, TypeScript, Python, FastAPI, PostgreSQL, Machine Learning, Redux Toolkit, Material-UI, Docker",
-    description: "A collaborative full-stack personal finance application being developed with a team. The application provides comprehensive budget management with transaction categorization, spending trend analysis, bill reminders, and goal tracking capabilities.\n\nThe project utilizes a modern tech stack with React 18 + TypeScript on the frontend and Python FastAPI on the backend. Advanced features include machine learning-powered expense categorization using scikit-learn, interactive data visualizations with Recharts, and integration with banking APIs through Plaid.\n\nKey technical implementations include Redux Toolkit for state management, SQLAlchemy ORM with PostgreSQL for data persistence, Celery with Redis for asynchronous task processing, and containerized deployment with Docker. The ML component uses scikit-learn for smart expense categorization with optional TensorFlow/PyTorch integration for predictive spending insights.",
+    title: "Personal Budget Analyzer",
+    githubUrl: "https://github.com/siwa-p/personal-budget-analyzer",
+    liveUrl: "https://drejienhbulqa.cloudfront.net/",
+    liveLabel: "Ledgr App",
+    skills: "React, TypeScript, Python, FastAPI, PostgreSQL, scikit-learn, Recharts, Redux Toolkit, Docker, AWS EC2, S3, CloudFront, ECR, Celery, Redis",
+    description: "A full-stack personal budgeting application (Ledgr) with a React/TypeScript frontend and Python FastAPI backend on PostgreSQL. The app provides comprehensive budget management with transaction categorization, spending trend analysis, and interactive visualizations.\n\nExpense categorization is powered by a scikit-learn ML model, with interactive spending charts built in Recharts. Async task processing is handled by Celery with Redis for background jobs.\n\nThe full stack is containerized with Docker (ECR registry), with the backend deployed on AWS EC2 and the frontend served via S3 and CloudFront for low-latency global distribution.",
     keyAchievements: [
-      "Full-stack Development: Building React + TypeScript frontend with Material-UI and Python FastAPI backend",
-      "Machine Learning Integration: Implementing intelligent expense categorization using scikit-learn",
-      "Advanced Features: Receipt scanning with OCR, predictive spending analysis, and automated savings recommendations",
-      "Team Collaboration: Working in an agile team environment with weekly meetings and collaborative planning",
-      "Modern DevOps: Containerized deployment with Docker Compose, Redis caching, and Celery task queues"
+      "Full-Stack: React + TypeScript frontend with Python FastAPI backend and PostgreSQL data layer",
+      "ML Integration: scikit-learn-powered expense categorization with interactive Recharts visualizations",
+      "Cloud Deployment: Backend on AWS EC2, frontend on S3/CloudFront, Docker images stored in ECR",
+      "Async Processing: Celery task queue with Redis for background jobs and notifications"
     ],
-    conclusionText: "This ongoing project demonstrates modern full-stack development practices, ML integration, team collaboration, and building production-ready financial applications with enterprise-grade architecture."
+    conclusionText: "Demonstrates end-to-end ownership of a production full-stack application — from ML model integration to containerized cloud deployment on AWS."
   },
   {
     id: 2,

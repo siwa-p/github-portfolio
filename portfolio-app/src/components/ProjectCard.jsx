@@ -55,6 +55,20 @@ const ProjectCard = ({ project }) => {
               )}
             </a>
           ))}
+          {project.liveUrl && (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link live-link"
+              aria-label={`Open live app: ${project.liveLabel || 'Live App'}`}
+            >
+              <img
+                src={`https://img.shields.io/badge/Live-${encodeURIComponent(project.liveLabel || 'Live App')}-success?logo=amazon-aws`}
+                alt={project.liveLabel || 'Live App'}
+              />
+            </a>
+          )}
           {project.documentUrl && (
             <a
               href={getAssetUrl(project.documentUrl)}
