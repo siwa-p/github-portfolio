@@ -1,10 +1,22 @@
-import React from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { getAssetUrl } from '../utils/config';
 import './ProjectCard.css';
 
 const ProjectCard = ({ project }) => {
+  const cardRef = useRef(null);
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => { if (entry.isIntersecting) { setVisible(true); observer.disconnect(); } },
+      { threshold: 0.08 }
+    );
+    if (cardRef.current) observer.observe(cardRef.current);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <div className="project-card">
+    <div ref={cardRef} className={`project-card${visible ? ' card-visible' : ''}`}>
       <div className="project-header">
         <h3 className="project-title">{project.title}</h3>
         <div className="project-links">
@@ -13,6 +25,7 @@ const ProjectCard = ({ project }) => {
             target="_blank"
             rel="noopener noreferrer"
             className="project-link github-link"
+            aria-label={`View ${project.title} on GitHub`}
           >
             <img
               src="https://img.shields.io/badge/GitHub-View_on_GitHub-blue?logo=GitHub"
@@ -26,6 +39,7 @@ const ProjectCard = ({ project }) => {
               target="_blank"
               rel="noopener noreferrer"
               className="project-link additional-link"
+              aria-label={link.label}
             >
               {link.label === "Exploratory Data Analysis" && (
                 <img
@@ -47,6 +61,7 @@ const ProjectCard = ({ project }) => {
               target="_blank"
               rel="noopener noreferrer"
               className="project-link doc-link"
+              aria-label="View project documentation"
             >
               <img
                 src="https://img.shields.io/badge/View-Project_Documentation-green?logo=Read-the-Docs"
@@ -91,7 +106,7 @@ const ProjectCard = ({ project }) => {
 
       {project.image && (
         <div className="project-image">
-          <img src={getAssetUrl(project.image)} alt={project.title} />
+          <img src={getAssetUrl(project.image)} alt={project.title} loading="lazy" />
         </div>
       )}
     </div>

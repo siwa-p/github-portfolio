@@ -12,9 +12,33 @@ export const personalInfo = {
   ]
 };
 
+export const skillCategories = [
+  {
+    category: "Data Engineering",
+    skills: ["Python", "SQL", "dbt", "Apache Airflow", "Prefect", "ETL/ELT Pipelines", "PostgreSQL", "Snowflake", "Azure Functions", "Docker", "GitHub Actions CI/CD", "Polars", "Pandas", "SQLAlchemy"]
+  },
+  {
+    category: "Machine Learning & AI",
+    skills: ["PyTorch", "scikit-learn", "XGBoost", "LSTM", "ARIMA", "Time-Series Forecasting", "NLP", "HuggingFace", "sentence-transformers", "ChromaDB", "3D CNN", "Kriging Interpolation"]
+  },
+  {
+    category: "Data Infrastructure",
+    skills: ["MinIO", "Dremio", "Snowflake", "PostgreSQL", "Redis", "Iceberg Tables", "Medallion Architecture", "Data Lake", "Data Warehouse"]
+  },
+  {
+    category: "APIs & Web",
+    skills: ["FastAPI", "REST APIs", "React", "TypeScript", "Streamlit", "Web Scraping", "Swagger / OpenAPI", "API Pagination", "Plaid"]
+  },
+  {
+    category: "Analytics & Visualization",
+    skills: ["R (Shiny, tidyverse)", "Matplotlib", "Seaborn", "Geospatial Visualization", "Recharts", "Seasonal ARIMA Forecasting"]
+  }
+];
+
 export const projects = [
   {
     id: 1,
+    category: "Ongoing",
     title: "Personal Budget Analyzer (Ongoing)",
     githubUrl: "https://github.com/Code-Campfire/smores-syntax",
     skills: "React, TypeScript, Python, FastAPI, PostgreSQL, Machine Learning, Redux Toolkit, Material-UI, Docker",
@@ -30,6 +54,7 @@ export const projects = [
   },
   {
     id: 2,
+    category: "Data Engineering",
     title: "International Trade Insights for United States",
     githubUrl: "https://github.com/siwa-p/Trends-in-International-Trades",
     skills: "Data Engineering, API Integration, Python, dbt, Dremio, MinIO, FastAPI, Streamlit, Prefect, Data Visualization",
@@ -38,6 +63,7 @@ export const projects = [
   },
   {
     id: 3,
+    category: "Data Engineering",
     title: "Marvan Think Tank Covid-19 Multinational Data Catalog",
     githubUrl: "https://github.com/siwa-p/marvan_research_data_pipeline",
     additionalLinks: [
@@ -59,6 +85,7 @@ export const projects = [
   },
   {
     id: 4,
+    category: "Machine Learning",
     title: "Air Quality: Machine learning models applied to air quality data",
     githubUrl: "https://github.com/siwa-p/Air-quality-monitoring-and-prediction-using-PurpleAir-data",
     skills: "APIs, Python (PyTorch, scikit-learn, Pandas), Regression, Machine Learning",
@@ -67,6 +94,7 @@ export const projects = [
   },
   {
     id: 5,
+    category: "Data Engineering",
     title: "NPPES Healthcare Analytics: ETL pipeline for healthcare provider distribution analysis across US counties",
     githubUrl: "https://github.com/siwa-p/NPPES-Project",
     skills: "ETL Pipelines, Python (Polars, Pandas), PostgreSQL, Azure Functions, API Integration, Data Engineering",
@@ -75,6 +103,7 @@ export const projects = [
   },
   {
     id: 6,
+    category: "Visualization",
     title: "Wildland Fires and their effects on US National Parks visitation",
     githubUrl: "https://github.com/siwa-p/Wildland-fires-and-their-effects-on-visitation-data-in-US-National-Parks/tree/main",
     skills: "R (Shiny, tidyverse), time-series forecasting, geospatial data visualization",
@@ -83,6 +112,7 @@ export const projects = [
   },
   {
     id: 7,
+    category: "Machine Learning",
     title: "Forecasting time-series data: A python implementation",
     githubUrl: "https://github.com/siwa-p/Time-Series-Forecasting",
     documentUrl: "/pdf/TSForecasting.pdf",
@@ -91,6 +121,7 @@ export const projects = [
   },
   {
     id: 8,
+    category: "Machine Learning",
     title: "Question-Answering with vector database",
     githubUrl: "https://github.com/siwa-p/Question_Answer_Vector_database/tree/main",
     skills: "Webscraping, chromadb, NLP, HuggingFace",
@@ -98,6 +129,7 @@ export const projects = [
   },
   {
     id: 9,
+    category: "Data Engineering",
     title: "Using pagination in Python",
     githubUrl: "https://github.com/siwa-p/Using-Pagination-in-Python",
     skills: "Python, APIs, Pagination",
@@ -105,6 +137,7 @@ export const projects = [
   },
   {
     id: 10,
+    category: "Data Engineering",
     title: "Janells Car Sales",
     githubUrl: "https://github.com/siwa-p/Jannells-Car-Sales",
     documentUrl: "/pdf/jannels_car_sales.pdf",
