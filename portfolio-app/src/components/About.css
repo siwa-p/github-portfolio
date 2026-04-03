@@ -1,35 +1,123 @@
-.about {
-  max-width: 1200px;
-  margin: 3rem auto;
-  padding: 2rem;
-  background-color: white;
-  border-radius: 10px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+.about-page {
+  min-height: 100vh;
 }
 
+/* Profile header — replaces the old Header component */
+.profile-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 3.5rem 3rem;
+  text-align: center;
+}
+
+.profile-name {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  line-height: 1.15;
+}
+
+.profile-title {
+  font-size: 1.15rem;
+  opacity: 0.85;
+  margin-bottom: 1.5rem;
+  font-weight: 400;
+}
+
+.profile-contact {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.profile-contact a {
+  color: white;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  transition: border-color 0.2s;
+}
+
+.profile-contact a:hover {
+  border-bottom-color: white;
+}
+
+.divider {
+  opacity: 0.5;
+}
+
+.profile-links {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.profile-links a {
+  color: white;
+  text-decoration: none;
+  padding: 0.45rem 1.1rem;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.profile-links a:hover {
+  background: white;
+  color: #667eea;
+  border-color: white;
+}
+
+/* Bio section */
 .about-content {
-  text-align: justify;
-  line-height: 1.8;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 3rem 2.5rem;
+}
+
+.about-heading {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 3px solid #667eea;
+  display: inline-block;
 }
 
 .about-content p {
-  font-size: 1.1rem;
+  font-size: 1.05rem;
+  line-height: 1.85;
+  color: #4a5568;
   margin-bottom: 1rem;
-  color: #333;
-}
-
-.about-content p b {
-  color: #667eea;
-  font-weight: 600;
+  text-align: justify;
 }
 
 @media (max-width: 768px) {
-  .about {
-    margin: 2rem 1rem;
-    padding: 1.5rem;
+  .profile-header {
+    padding: 2.5rem 1.5rem;
   }
 
-  .about-content p {
-    font-size: 1rem;
+  .profile-name {
+    font-size: 2rem;
+  }
+
+  .profile-contact {
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .about-content {
+    padding: 2rem 1.5rem;
   }
 }
