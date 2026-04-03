@@ -3,7 +3,7 @@ export const personalInfo = {
   location: "Pennsylvania, USA",
   phone: "+1 (225) 210-0199",
   email: "prasiwakoti@gmail.com",
-  resumeUrl: "/pdf/resume_prahlad.pdf",
+  resumeUrl: "/pdf/prahlad_resume.pdf",
   linkedinUrl: "https://www.linkedin.com/in/prahlad-siwakoti/",
   githubUrl: "https://github.com/siwa-p",
   googleScholarUrl: "https://scholar.google.com/citations?user=ZUcAvcsAAAAJ&hl=en&oi=ao",
