@@ -39,6 +39,25 @@ export const skillCategories = [
 
 export const projects = [
   {
+    id: 11,
+    category: "Machine Learning",
+    title: "Jobs Radar",
+    githubUrl: "https://github.com/siwa-p/jobs-radar",
+    additionalLinks: [
+      { label: "PyPI Package", url: "https://pypi.org/project/jobs-radar/" }
+    ],
+    skills: "Python, FastAPI, Streamlit, OpenAI API, Qdrant, SQLite, Vector Search, NLP, Web Scraping, uv",
+    description: "Jobs Radar is a personalized job search automation tool that scrapes, ranks, and rates job listings against your resume. It streamlines the full discovery workflow—from concurrent data collection through intelligent ranking—with a feedback loop that improves recommendations over time.\n\nResume parsing converts raw text into a structured profile using OpenAI's API, identifying target roles and key skills. A concurrent scraper pulls listings from Indeed via thread pools, then deduplicates and tags each result for seniority level, remote availability, and experience requirements.\n\nA hybrid vector search system combines dense embeddings with sparse keyword matching via Qdrant, and an LLM-as-judge component (gpt-4o-mini) scores each opportunity on a 1–10 scale. The system learns from user ratings to personalize future recommendations, with all data persisted in SQLite and exportable to CSV.",
+    keyAchievements: [
+      "Published to PyPI: Packaged and distributed as an installable Python library (jobs-radar) with uv for dependency management",
+      "Hybrid Vector Search: Combined dense semantic embeddings with sparse keyword matching in Qdrant for accurate job-resume similarity ranking",
+      "LLM-as-Judge Scoring: Used gpt-4o-mini to evaluate and score each listing on a 1–10 relevance scale against the parsed resume profile",
+      "Personalized Feedback Loop: User ratings are stored and used to continuously refine future search results",
+      "Dual Interface: REST API via FastAPI with Swagger docs and an interactive Streamlit dashboard for browsing and rating listings"
+    ],
+    conclusionText: "Demonstrates end-to-end ML system design: concurrent data collection, vector search, LLM integration, feedback-driven personalization, and production packaging as a published PyPI library."
+  },
+  {
     id: 1,
     category: "Ongoing",
     title: "Personal Budget Analyzer",

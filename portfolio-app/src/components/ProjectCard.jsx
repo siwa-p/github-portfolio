@@ -53,6 +53,12 @@ const ProjectCard = ({ project }) => {
                   alt={link.label}
                 />
               )}
+              {link.label === "PyPI Package" && (
+                <img
+                  src="https://img.shields.io/badge/PyPI-Published_Package-blue?logo=pypi&logoColor=white"
+                  alt={link.label}
+                />
+              )}
             </a>
           ))}
           {project.liveUrl && (
